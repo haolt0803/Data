@@ -1,0 +1,25 @@
+=== SVM OVR BEST THRESHOLDED - Classification Report ===
+
+                precision    recall  f1-score   support
+
+           end     0.9688    1.0000    0.9841        31
+   end_present     0.9667    0.9667    0.9667        30
+          home     0.9375    0.9783    0.9574        46
+    next_slide     1.0000    0.9333    0.9655        45
+previous_slide     0.9574    0.9783    0.9677        46
+   rotate_down     0.9796    0.8889    0.9320        54
+   rotate_left     0.8772    0.9434    0.9091        53
+  rotate_right     0.9583    0.8846    0.9200        52
+     rotate_up     0.9608    0.9245    0.9423        53
+ start_present     0.9062    0.9355    0.9206        31
+       zoom_in     0.9808    0.9808    0.9808        52
+ zoom_in_slide     1.0000    1.0000    1.0000        31
+      zoom_out     0.9464    0.9815    0.9636        54
+zoom_out_slide     0.9118    1.0000    0.9538        31
+
+      accuracy                         0.9524       609
+     macro avg     0.9537    0.9568    0.9546       609
+  weighted avg     0.9537    0.9524    0.9523       609
+
+
+Test Accuracy: 0.952381

@@ -1,0 +1,4 @@
+comparison,a_both_correct,b_m1_correct_m2_wrong,c_m1_wrong_m2_correct,d_both_wrong,statistic,p_value,significant,better_model
+KNN vs SVM_OVR_Best,566,1,14,28,1.0,0.0009765625,True,SVM_OVR_Best
+RandomForest vs SVM_OVR_Best,576,4,4,25,4.0,1.0,False,
+KNN vs RandomForest,565,2,15,27,2.0,0.002349853515625,True,RandomForest

@@ -1,0 +1,4 @@
+comparison,chi_square,p_value,significant,model1_only_correct,model2_only_correct,both_correct,both_wrong,better_model
+KNN vs SVM_Complex,5.785714285714286,0.016156931261181322,True,2,12,551,29,SVM_Complex
+RandomForest vs SVM_Complex,0.5714285714285714,0.4496917979688908,False,5,2,561,26,
+KNN vs RandomForest,8.470588235294118,0.00360934693594544,True,2,15,551,26,RandomForest

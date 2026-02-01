@@ -1,0 +1,23 @@
+Classification Report:
+                precision    recall  f1-score   support
+
+           end       1.00      0.94      0.97        31
+   end_present       0.85      0.93      0.89        30
+          home       0.92      0.98      0.95        46
+    next_slide       1.00      0.91      0.95        45
+previous_slide       0.94      0.98      0.96        46
+   rotate_down       0.98      0.83      0.90        54
+   rotate_left       0.84      0.96      0.89        53
+  rotate_right       0.96      0.87      0.91        52
+     rotate_up       0.91      0.92      0.92        53
+ start_present       0.91      0.94      0.92        31
+       zoom_in       0.96      0.90      0.93        52
+ zoom_in_slide       0.91      0.97      0.94        31
+      zoom_out       0.95      0.96      0.95        54
+zoom_out_slide       0.97      1.00      0.98        31
+
+      accuracy                           0.93       609
+     macro avg       0.93      0.94      0.93       609
+  weighted avg       0.93      0.93      0.93       609
+
+Accuracy: 0.9310

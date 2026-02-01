@@ -1,0 +1,42 @@
+======================================================================
+STACKING ENSEMBLE MODEL - CLASSIFICATION REPORT
+======================================================================
+
+BASE MODELS:
+   - KNN:           0.9310 (93.10%)
+   - SVM:          0.9425 (94.25%) [Simple]
+   - RandomForest: 0.9524 (95.24%)
+
+STACKING ENSEMBLE:
+   - Test Accuracy: 0.9475 (94.75%)
+   - CV Accuracy:   0.9897 (+/- 0.0022)
+
+IMPROVEMENT:
+   - vs KNN: +1.64%
+   - vs SVM:  +0.49%
+   - vs RF:  -0.49%
+
+======================================================================
+DETAILED CLASSIFICATION REPORT:
+======================================================================
+
+                precision    recall  f1-score   support
+
+           end       0.97      0.97      0.97        31
+   end_present       0.93      0.93      0.93        30
+          home       0.92      0.98      0.95        46
+    next_slide       0.98      0.93      0.95        45
+previous_slide       1.00      0.98      0.99        46
+   rotate_down       0.98      0.89      0.93        54
+   rotate_left       0.89      0.94      0.92        53
+  rotate_right       0.94      0.88      0.91        52
+     rotate_up       0.94      0.92      0.93        53
+ start_present       0.94      0.94      0.94        31
+       zoom_in       0.94      0.98      0.96        52
+ zoom_in_slide       0.94      1.00      0.97        31
+      zoom_out       0.95      0.96      0.95        54
+zoom_out_slide       0.97      1.00      0.98        31
+
+      accuracy                           0.95       609
+     macro avg       0.95      0.95      0.95       609
+  weighted avg       0.95      0.95      0.95       609

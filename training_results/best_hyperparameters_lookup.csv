@@ -1,0 +1,15 @@
+pose_label,best_kernel,best_C,best_gamma,cv_f1_score
+end,rbf,0.1,1,0.9709243697478993
+end_present,rbf,1.0,1,0.9725612648221345
+home,rbf,1.0,1,0.9696772486772488
+next_slide,rbf,0.1,0.1,0.938710380330481
+previous_slide,rbf,0.1,auto,0.967802008412409
+rotate_down,rbf,1.0,auto,0.9454135004818648
+rotate_left,rbf,1.0,auto,0.9335945366433173
+rotate_right,rbf,1.0,0.1,0.9532181543024304
+rotate_up,rbf,0.1,1,0.9392227736398484
+start_present,rbf,0.01,1,0.9638370592031921
+zoom_in,rbf,0.1,1,0.9641658000052782
+zoom_in_slide,rbf,0.01,1,0.9730374552983247
+zoom_out,rbf,0.01,1,0.974306894460938
+zoom_out_slide,rbf,10.0,1,0.9581283643892341

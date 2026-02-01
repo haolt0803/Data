@@ -1,0 +1,2 @@
+{'cv_acc': 0.9511065480264659, 'delta_weight': 5.0, 'min_delta_mag': 0.0, 'C': 50, 'gamma': 0.1, 'class_weight': None, 'scaler': StandardScaler()}
+test_accuracy=0.9474548440065681
